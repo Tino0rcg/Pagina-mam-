@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Elegant table setting for a high-end dinner event",
+      "imageUrl": "https://picsum.photos/seed/catering1/1920/1080",
+      "imageHint": "catering wedding"
+    },
+    {
+      "id": "service-wedding",
+      "description": "Exquisite wedding buffet with floral arrangements",
+      "imageUrl": "https://picsum.photos/seed/wedding/800/600",
+      "imageHint": "wedding food"
+    },
+    {
+      "id": "service-corporate",
+      "description": "Sophisticated corporate cocktail event appetizers",
+      "imageUrl": "https://picsum.photos/seed/corporate/800/600",
+      "imageHint": "corporate catering"
+    },
+    {
+      "id": "service-cocktail",
+      "description": "Selection of vibrant and elegant cocktails",
+      "imageUrl": "https://picsum.photos/seed/cocktails/800/600",
+      "imageHint": "cocktails bartender"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Gourmet appetizer presentation",
+      "imageUrl": "https://picsum.photos/seed/appetizer/600/600",
+      "imageHint": "gourmet food"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Outdoor garden party setup",
+      "imageUrl": "https://picsum.photos/seed/garden/600/600",
+      "imageHint": "garden party"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Plated main course with artistic presentation",
+      "imageUrl": "https://picsum.photos/seed/main/600/600",
+      "imageHint": "plated dinner"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Dessert bar with miniature treats",
+      "imageUrl": "https://picsum.photos/seed/dessert/600/600",
+      "imageHint": "dessert bar"
+    },
+    {
+      "id": "about-team",
+      "description": "Passionate team of professional chefs and servers",
+      "imageUrl": "https://picsum.photos/seed/chefs/1200/800",
+      "imageHint": "chef kitchen"
+    }
+  ]
 }
